@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HelloAndroid2026.MainPage"
+             Title="Géocoding">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Label Text="Géocoding — adresse → coordonnées" FontAttributes="Bold" />
+            <Entry x:Name="AddressEntry" Placeholder="Entrez une adresse (ex: 10 Downing St, London)" />
+            <Button x:Name="GeocodeAddressBtn" Text="Géocoder l'adresse" Clicked="OnGeocodeAddressClicked" />
+
+            <BoxView HeightRequest="1" Color="#CCC" />
+
+            <Label Text="Géocoding inverse — coordonnées → adresse" FontAttributes="Bold" />
+            <?xml version="1.0" encoding="utf-8" ?>
+            <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HelloAndroid2026.MainPage"
+             Title="Géocoding">
+                <ScrollView>
+                    <VerticalStackLayout Padding="20" Spacing="12">
+                        <Label Text="Géocoding — adresse → coordonnées" FontAttributes="Bold" />
+                        <Entry x:Name="AddressEntry" Placeholder="Entrez une adresse (ex: 10 Downing St, London)" />
+                        <Button x:Name="GeocodeAddressBtn" Text="Géocoder l'adresse" Clicked="OnGeocodeAddressClicked" />
+
+                        <BoxView HeightRequest="1" Color="#CCC" />
+
+                        <Label Text="Géocoding inverse — coordonnées → adresse" FontAttributes="Bold" />
+                        <ActivityIndicator x:Name="BusyIndicator" IsVisible="False" IsRunning="False" />
+
+                        <BoxView HeightRequest="1" Color="#CCC" />
+
+                        <Label Text="Compteur (existant)" FontAttributes="Bold" />
+                        <Button x:Name="CounterBtn"
+                    Text="Cliquez ici"
+                    Clicked="OnCounterClicked"
+                    HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </ScrollView>
+            </ContentPage>
